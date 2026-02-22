@@ -1,0 +1,15 @@
+# Core dependencies
+pymem>=1.10.0
+pywin32>=305
+psutil>=5.9.5
+
+# GUI framework
+PyQt5>=5.15.9
+
+# Data handling
+pyyaml>=6.0
+pillow>=10.0.0
+
+# Utilities
+numpy>=1.24.0
+colorama>=0.4.6

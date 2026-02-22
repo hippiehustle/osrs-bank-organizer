@@ -1,0 +1,298 @@
+{
+  "items": [
+    {
+      "item_id": 1,
+      "name": "Bronze sword",
+      "value": 100,
+      "stackable": false,
+      "category": "Combat Gear"
+    },
+    {
+      "item_id": 2,
+      "name": "Iron sword",
+      "value": 500,
+      "stackable": false,
+      "category": "Combat Gear"
+    },
+    {
+      "item_id": 3,
+      "name": "Steel sword",
+      "value": 1000,
+      "stackable": false,
+      "category": "Combat Gear"
+    },
+    {
+      "item_id": 4,
+      "name": "Bronze platebody",
+      "value": 200,
+      "stackable": false,
+      "category": "Combat Gear"
+    },
+    {
+      "item_id": 5,
+      "name": "Iron platebody",
+      "value": 800,
+      "stackable": false,
+      "category": "Combat Gear"
+    },
+    {
+      "item_id": 6,
+      "name": "Wooden shield",
+      "value": 50,
+      "stackable": false,
+      "category": "Combat Gear"
+    },
+    {
+      "item_id": 100,
+      "name": "Bronze axe",
+      "value": 50,
+      "stackable": false,
+      "category": "Tools"
+    },
+    {
+      "item_id": 101,
+      "name": "Iron axe",
+      "value": 200,
+      "stackable": false,
+      "category": "Tools"
+    },
+    {
+      "item_id": 102,
+      "name": "Bronze pickaxe",
+      "value": 50,
+      "stackable": false,
+      "category": "Tools"
+    },
+    {
+      "item_id": 103,
+      "name": "Iron pickaxe",
+      "value": 200,
+      "stackable": false,
+      "category": "Tools"
+    },
+    {
+      "item_id": 104,
+      "name": "Hammer",
+      "value": 10,
+      "stackable": false,
+      "category": "Tools"
+    },
+    {
+      "item_id": 105,
+      "name": "Chisel",
+      "value": 5,
+      "stackable": false,
+      "category": "Tools"
+    },
+    {
+      "item_id": 200,
+      "name": "Attack potion(4)",
+      "value": 100,
+      "stackable": false,
+      "category": "Potions"
+    },
+    {
+      "item_id": 201,
+      "name": "Strength potion(4)",
+      "value": 100,
+      "stackable": false,
+      "category": "Potions"
+    },
+    {
+      "item_id": 202,
+      "name": "Defence potion(4)",
+      "value": 100,
+      "stackable": false,
+      "category": "Potions"
+    },
+    {
+      "item_id": 203,
+      "name": "Prayer potion(4)",
+      "value": 500,
+      "stackable": false,
+      "category": "Potions"
+    },
+    {
+      "item_id": 300,
+      "name": "Shrimp",
+      "value": 5,
+      "stackable": false,
+      "category": "Food"
+    },
+    {
+      "item_id": 301,
+      "name": "Trout",
+      "value": 15,
+      "stackable": false,
+      "category": "Food"
+    },
+    {
+      "item_id": 302,
+      "name": "Salmon",
+      "value": 25,
+      "stackable": false,
+      "category": "Food"
+    },
+    {
+      "item_id": 303,
+      "name": "Lobster",
+      "value": 50,
+      "stackable": false,
+      "category": "Food"
+    },
+    {
+      "item_id": 304,
+      "name": "Shark",
+      "value": 100,
+      "stackable": false,
+      "category": "Food"
+    },
+    {
+      "item_id": 400,
+      "name": "Air rune",
+      "value": 5,
+      "stackable": true,
+      "category": "Runes"
+    },
+    {
+      "item_id": 401,
+      "name": "Water rune",
+      "value": 5,
+      "stackable": true,
+      "category": "Runes"
+    },
+    {
+      "item_id": 402,
+      "name": "Earth rune",
+      "value": 5,
+      "stackable": true,
+      "category": "Runes"
+    },
+    {
+      "item_id": 403,
+      "name": "Fire rune",
+      "value": 5,
+      "stackable": true,
+      "category": "Runes"
+    },
+    {
+      "item_id": 404,
+      "name": "Nature rune",
+      "value": 100,
+      "stackable": true,
+      "category": "Runes"
+    },
+    {
+      "item_id": 405,
+      "name": "Law rune",
+      "value": 150,
+      "stackable": true,
+      "category": "Runes"
+    },
+    {
+      "item_id": 500,
+      "name": "Copper ore",
+      "value": 10,
+      "stackable": true,
+      "category": "Resources"
+    },
+    {
+      "item_id": 501,
+      "name": "Tin ore",
+      "value": 10,
+      "stackable": true,
+      "category": "Resources"
+    },
+    {
+      "item_id": 502,
+      "name": "Iron ore",
+      "value": 50,
+      "stackable": true,
+      "category": "Resources"
+    },
+    {
+      "item_id": 503,
+      "name": "Coal",
+      "value": 100,
+      "stackable": true,
+      "category": "Resources"
+    },
+    {
+      "item_id": 504,
+      "name": "Logs",
+      "value": 5,
+      "stackable": true,
+      "category": "Resources"
+    },
+    {
+      "item_id": 505,
+      "name": "Oak logs",
+      "value": 15,
+      "stackable": true,
+      "category": "Resources"
+    },
+    {
+      "item_id": 600,
+      "name": "Potato seed",
+      "value": 5,
+      "stackable": true,
+      "category": "Seeds"
+    },
+    {
+      "item_id": 601,
+      "name": "Onion seed",
+      "value": 5,
+      "stackable": true,
+      "category": "Seeds"
+    },
+    {
+      "item_id": 602,
+      "name": "Cabbage seed",
+      "value": 5,
+      "stackable": true,
+      "category": "Seeds"
+    },
+    {
+      "item_id": 700,
+      "name": "Gold ring",
+      "value": 100,
+      "stackable": false,
+      "category": "Jewelry"
+    },
+    {
+      "item_id": 701,
+      "name": "Sapphire ring",
+      "value": 500,
+      "stackable": false,
+      "category": "Jewelry"
+    },
+    {
+      "item_id": 702,
+      "name": "Emerald ring",
+      "value": 800,
+      "stackable": false,
+      "category": "Jewelry"
+    },
+    {
+      "item_id": 703,
+      "name": "Ruby ring",
+      "value": 1500,
+      "stackable": false,
+      "category": "Jewelry"
+    },
+    {
+      "item_id": 704,
+      "name": "Diamond ring",
+      "value": 3000,
+      "stackable": false,
+      "category": "Jewelry"
+    },
+    {
+      "item_id": 995,
+      "name": "Coins",
+      "value": 1,
+      "stackable": true,
+      "category": "Currency"
+    }
+  ]
+}

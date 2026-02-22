@@ -1,0 +1,69 @@
+# OSRS Bank Organizer Configuration
+
+# BlueStacks Configuration
+bluestacks:
+  process_name: "HD-Player.exe"  # Default BlueStacks process
+  scan_timeout: 30  # Seconds to wait for process detection
+
+# Memory Settings
+memory:
+  read_delay: 0.01  # Delay between memory reads (seconds)
+  write_delay: 0.05  # Delay between memory writes (seconds)
+  verify_writes: true  # Verify memory writes succeeded
+
+# Bank Organization
+bank:
+  max_slots: 816  # Maximum bank slots
+  items_per_tab: 9  # Items per row in bank interface
+  default_sort: "category"  # Options: category, value, name, custom
+
+# Sorting Categories (priority order)
+categories:
+  - name: "Combat Gear"
+    priority: 1
+    keywords: ["sword", "armor", "shield", "helmet", "platebody"]
+  - name: "Tools"
+    priority: 2
+    keywords: ["axe", "pickaxe", "hammer", "chisel"]
+  - name: "Potions"
+    priority: 3
+    keywords: ["potion", "brew", "dose"]
+  - name: "Food"
+    priority: 4
+    keywords: ["food", "fish", "meat", "cake", "pie"]
+  - name: "Runes"
+    priority: 5
+    keywords: ["rune", "catalyst"]
+  - name: "Resources"
+    priority: 6
+    keywords: ["ore", "bar", "log", "plank", "hide", "leather"]
+  - name: "Seeds"
+    priority: 7
+    keywords: ["seed", "sapling"]
+  - name: "Jewelry"
+    priority: 8
+    keywords: ["ring", "amulet", "necklace", "bracelet"]
+  - name: "Miscellaneous"
+    priority: 99
+    keywords: []
+
+# GUI Settings
+gui:
+  theme: "dark"  # Options: dark, light
+  window_width: 1200
+  window_height: 800
+  show_item_values: true
+  show_item_icons: true
+
+# Safety Settings
+safety:
+  enable_backup: true  # Backup bank state before changes
+  max_operations_per_second: 10  # Rate limiting
+  require_confirmation: true  # Confirm before major changes
+
+# Logging
+logging:
+  level: "INFO"  # Options: DEBUG, INFO, WARNING, ERROR
+  log_to_file: true
+  log_file: "logs/bank_organizer.log"
+  max_log_size_mb: 10
